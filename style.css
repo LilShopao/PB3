@@ -197,6 +197,10 @@ h3 {
     font-size: 1.35rem;
 }
 
+.SubH {
+    color: #d8c8ff;
+}
+
 p {
     color: var(--muted);
     line-height: 1.75;
@@ -531,7 +535,13 @@ p {
     font-weight: 900;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    font-size: 0.75rem;
+    font-size: 1rem;
+}
+
+.popular-tag {
+    font-size: 0.75em;
+    letter-spacing: normal;
+    white-space: nowrap;
 }
 
 .package-card h3 {
