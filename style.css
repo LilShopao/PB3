@@ -144,7 +144,7 @@ a {
 .hero-bg {
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(7, 7, 10, 0.92), rgba(7, 7, 10, 0.48), rgba(7, 7, 10, 0.86)), url("Full picture.jpg") center / cover no-repeat;
+    background: linear-gradient(90deg, rgba(7, 7, 10, 0.92), rgba(7, 7, 10, 0.48), rgba(7, 7, 10, 0.86)), url("Main Picture.JPG") center / cover no-repeat;
     transform: scale(1.03);
 }
 
@@ -194,6 +194,13 @@ h3 {
 p {
     color: var(--muted);
     line-height: 1.75;
+}
+
+#Pricing {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: var(--muted);
 }
 
 .hero-copy {
@@ -478,7 +485,7 @@ p {
 }
 
 .booking-hero::before {
-    background: linear-gradient(rgba(7, 7, 10, .75), rgba(7, 7, 10, .9)), url("Full picture.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(7, 7, 10, .75), rgba(7, 7, 10, .9)), url("Main Picture.JPG") center / cover no-repeat;
 }
 
 .shop-hero::before {
