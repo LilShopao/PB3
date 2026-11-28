@@ -144,8 +144,14 @@ a {
 .hero-bg {
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(7, 7, 10, 0.92), rgba(7, 7, 10, 0.48), rgba(7, 7, 10, 0.86)), url("Main Picture.JPG") center / cover no-repeat;
+    background: linear-gradient( 90deg, rgba(7, 7, 10, 0.92), rgba(7, 7, 10, 0.48), rgba(7, 7, 10, 0.86)), url("Main Picture.JPG") center / cover no-repeat;
     transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+    .hero-bg {
+        background-image: linear-gradient( 90deg, rgba(7, 7, 10, 0.92), rgba(7, 7, 10, 0.48), rgba(7, 7, 10, 0.86)), url("Main Picture1.jpg");
+    }
 }
 
 .hero::after {
@@ -485,7 +491,7 @@ p {
 }
 
 .booking-hero::before {
-    background: linear-gradient(rgba(7, 7, 10, .75), rgba(7, 7, 10, .9)), url("Main Picture.JPG") center / cover no-repeat;
+    background: linear-gradient(rgba(7, 7, 10, .75), rgba(7, 7, 10, .9)), url("Main Picture1.JPG") center / cover no-repeat;
 }
 
 .shop-hero::before {
